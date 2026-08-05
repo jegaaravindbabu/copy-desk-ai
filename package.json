@@ -1,0 +1,13 @@
+{
+  "name": "copydesk-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI copyediting & QC console for journal manuscripts — deterministic rules + Claude judgment layer.",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1"
+  }
+}
